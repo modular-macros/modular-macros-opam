@@ -10,12 +10,12 @@ A repository of [OPAM][opam] packages for [Modular Macros][modular-macros]
 Installing the MacoCaml prototype compiler:
 ```
 opam switch create macocaml \
-  --packages=ocaml-variants.5.5.0+macocaml-prototype-2026-10-08 \
+  --packages=ocaml-variants.5.6.0+macocaml-prototype-2026-12-13 \
   --repos=default,macocaml=git+https://github.com/modular-macros/modular-macros-opam.git
 ```
 
 The compiler is built from the
-[macocaml-prototype-2026-10-08](https://github.com/modular-macros/ocaml-macros/tree/macocaml-prototype-2026-10-08)
+[macocaml-prototype-2026-12-13](https://github.com/modular-macros/ocaml-macros/tree/macocaml-prototype-2026-12-13)
 branch of the
 [modular-macros/ocaml-macros](https://github.com/modular-macros/ocaml-macros)
 repository.
